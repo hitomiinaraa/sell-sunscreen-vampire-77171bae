@@ -1,3 +1,4 @@
+// Soft light, clear steps, steady hands.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const pitch =
